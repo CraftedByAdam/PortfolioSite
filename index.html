@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraftedByAdam | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Crafted<span>By</span>Adam</div>
+        <div class="nav-links">
+            <a href="#work">Work</a>
+            <a href="#contact" class="btn-nav">Hire Me</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+    <div class="container">
+        <h1>I <span>Build </span>Your <span>Ideas</span></h1>
+        <p>I specialize in clean code and modern design. Ready to bring your next project to life.</p>
+    </div>
+</header>
+
+        <section id="services" class="container" style="margin-bottom: 80px;">
+    <h2 class="section-title">What I Do</h2>
+    <div class="services-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+        <div class="service-item">
+            <h4 style="color: var(--accent); margin-bottom: 10px;">Custom Development</h4>
+            <p style="color: var(--text-dim); font-size: 0.9rem;">Clean, hand-coded websites built from scratch to ensure speed and security.</p>
+        </div>
+        <div class="service-item">
+            <h4 style="color: var(--accent); margin-bottom: 10px;">Responsive Design</h4>
+            <p style="color: var(--text-dim); font-size: 0.9rem;">Websites that look and perform perfectly on desktops, tablets, and smartphones.</p>
+        </div>
+        <div class="service-item">
+            <h4 style="color: var(--accent); margin-bottom: 10px;">Performance Hosting</h4>
+            <p style="color: var(--text-dim); font-size: 0.9rem;">Deployment using Cloudflare technology for lightning-fast global load times.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="work" class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="projects-grid">
+            
+            <!-- Project 1 -->
+<div class="project-card">
+    <div class="project-content">
+        <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Cloudflare</span>
+        <h3>Morbid Monstrosities</h3>
+                    <p>A custom interactive website featuring a dynamic creature gallery. Built with performance and user experience in mind.</p>
+                    <a href="https://craftedbyadam.github.io/Morbid-Monstrosities/" target="_blank" class="project-link">Visit Site →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+    <div class="project-content">
+        <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Cloudflare</span>
+        <h3>EasyRide</h3>
+                    <p>A custom interactive website featuring private driver service. Built with performance and user experience in mind.</p>
+                    <a href="https://craftedbyadam.github.io/easyride-privatedriver/" target="_blank" class="project-link">Visit Site →</a>
+                </div>
+            </div>
+
+            <div class="project-card empty">
+                <div class="project-content">
+                    <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Cloudflare</span>
+                    <h3>Med Spa</h3>
+                    <a href="https://craftedbyadam.github.io/medspa-site/" target="_blank" class="project-link">Visit Site →</a>
+                    <p>Remade and designed website for a Med Spa</p>
+                </div>
+            </div>
+
+            <div class="project-card empty">
+                <div class="project-content">
+                    <span class="tech-tag">HTML</span><span class="tech-tag">CSS</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Cloudflare</span>
+                    <h3>The Guessing Game</h3>
+                    <a href="https://craftedbyadam.github.io/The-Guessing-Game/" target="_blank" class="project-link">Visit Site →</a>
+                    <p>A fun, logic-based web game where players have 7 tries to guess a secret number between 1 and 100.</p>
+                </div>
+            </div>
+
+            <!-- Future Project -->
+            <div class="project-card empty">
+                <div class="project-content">
+                    <h3>Coming Soon</h3>
+                    <p>Currently developing a new project. Stay tuned for updates.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Ready to start?</h2>
+                <p>Send me a message and I will get back to you shortly.</p>
+                
+                <form action="https://formspree.io/f/mojqjwrr" method="POST">
+                    <div class="input-row">
+                        <input type="text" name="name" placeholder="Full Name" required>
+                        <input type="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+    <div class="social-links" style="margin-bottom: 20px;">
+        <a href="https://github.com/CraftedByAdam" target="_blank" style="color: var(--text-dim); margin: 0 10px; text-decoration: none;">GitHub</a>
+        <!--<a href="https://linkedin.com/in/adam-korabi-261a6a280" target="_blank" style="color: var(--text-dim); margin: 0 10px; text-decoration: none;">LinkedIn</a>-->
+    </div>
+    <p>&copy; 2025 CraftedByAdam. All rights reserved.</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
